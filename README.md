@@ -112,7 +112,7 @@ Use the GUI installer:
 
 # Git Commands
 
-When using Git in the command line, if you need help enter `git --help` or `git -h` and press enter/return. `--help` or `-h` is called an **option**. Options helps you specify additional parameters that alters the behavior of the command. Options can be **verbose** denoted by `--` + a command and **brief** `-` + an single letter command. For instance, `--help` (verbose) and `-h` (brief) both take you to a help screen for many programs.
+When using Git in the command line, if you need help enter `git --help` or `git -h` and press enter/return. `--help` or `-h` is called an **option**. Options helps you specify additional parameters that alters the behavior of the command. Options can be **verbose** denoted by `--` + a command and **brief** `-` + an single letter command. `--help` (verbose) or `-h` (brief) will bring up a help menu for most programs.
 
 `git --help` or `git -h` gives you a whole list of commands along with a brief explanation
 ![A screenshot of a Powershell window displaying a "help screen" listing common Git commands.](media/github_help.png)
