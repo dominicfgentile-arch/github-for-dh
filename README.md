@@ -1,7 +1,7 @@
 # Welcome to GitHub for Digital Humanities! 
 This GitHub repository is intended for participants of a workshop taught as part of an Intro to Digital Humanities course catered towards Master of Library Science students. In this workshop we will cover the benefits of GitHub, how Git works, and how to download the files on this GitHub repository to your own computer. Additionally, we will show you examples of DH projects that use GitHub pages to display static websites.
 
-Much of this workshop is devoted to learning how to clone this repository using the command line on your computer. While many of you may be concerned, don't worry! You will learn a few simple commands that will help you navigate to different files and folders (called directories) on your computer. After we cover these basic commands, you will be able to clone this repository.
+Much of this workshop is devoted to learning how to clone this repository using the command line on your computer. While many of you may be concerned, don't worry! You will learn a few simple commands that will help you navigate to different files and folders (called **directories**) on your computer. After we cover these basic commands, you will be able to clone this repository.
 
 This README is divided into the following sections:
 - [What is a README?](#what-is-a-readme)
@@ -16,17 +16,19 @@ This README is divided into the following sections:
 - [References](#references)
 - [Resources](#resources)
 
-**Please reference the handout for step-by-step instructions during the exercise, but please feel free to reference this README throughout this workshop!**
+**Please reference the [handout](handouts/handout.md) for step-by-step instructions during the exercise, but please feel free to reference this README throughout this workshop!**
 
 # What is a README?
 A README is a document created by project developers to share essential information about their projects. They are usually stored as text (.txt) or markdown (.md) files. The file you see here is a markdown file, which allows you to display text, insert links, images, code blocks, and tables, and create headings using plain text.
 
-For an example: [Here's the link to this workshop's Google Slides presentation](https://docs.google.com/presentation/d/1M-7CvYWcNbAYxR1pd-Vlye9EqJs41LvprNJEbv2ePw4/edit?usp=sharing).
+[Here is an example link which takes you to this workshop's Google Slides presentation](https://docs.google.com/presentation/d/1M-7CvYWcNbAYxR1pd-Vlye9EqJs41LvprNJEbv2ePw4/edit?usp=sharing).
 
 README files are displayed on the homepage of a GitHub repository. If you are on the homepage go to [this link](https://github.com/dominicfgentile-arch/dh-github-practice/blob/main/README.md) to see how a typical file created in GitHub appears.
 
-Fine the toggle towards the top of your screen and switch it to "Code" view.
+Find the toggle towards the top of your screen and switch it to "Code" view.
 ![Image of a toggle that allows you to change between the rendered text and raw code/plain text of a document](media/code_toggle.png)
+
+Use this [link](https://github.com/dominicfgentile-arch/github-for-dh) to return to the homepage.
 
 GitHub is optimal for sharing code and other files containing text but not for media such as video and music files. Common file formats include:
 | Name | Extension        | Common Uses |
@@ -49,7 +51,7 @@ Programs like Command Prompt, Powershell, and Terminal are **command line interf
 
 ## Why use the command line?
 
-Using the command line is best for repetitive tasks that would be challenging to complete using your computers **graphical user interface** (or GUI). This is especially useful for researchers who may work on corpora of text or music. You may need to rename thousands of files according to a specific naming schema and upload them to GitHub to share with other researchers and librarians. Finding, renaming, and uploading each file could take hours using the GUI but seconds using the command line!
+Using the command line is best for repetitive tasks that would be challenging to complete using your computers **graphical user interface** (or GUI). This is especially useful for researchers who may work on text or music corpora. You may need to rename thousands of files according to a specific naming schema and upload them to GitHub to share with other researchers and librarians. Finding, renaming, and uploading each file could take hours using the GUI but seconds using the command line!
 
 While it may seems complicated at first, knowing only a handful of commands will allow you to navigate your computer and retrieve or upload files to GitHub.
 
@@ -112,7 +114,7 @@ Use the GUI installer:
 
 # Git Commands
 
-When using Git in the command line, if you need help enter `git --help` or `git -h` and press enter/return. `--help` or `-h` is called an **option**. Options helps you specify additional parameters that alters the behavior of the command. Options can be **verbose** denoted by `--` + a command and **brief** `-` + an single letter command. `--help` (verbose) or `-h` (brief) will bring up a help menu for most programs.
+When using Git in the command line, if you need help enter `git --help` or `git -h` and press enter/return. `--help` or `-h` is called an **option**. Options helps you specify additional parameters that alter the behavior of the command. Options can be **verbose** denoted by `--` + a command and **brief** `-` + an single letter command. `--help` (verbose) or `-h` (brief) will bring up a help menu for most programs.
 
 `git --help` or `git -h` gives you a whole list of commands along with a brief explanation
 ![A screenshot of a Powershell window displaying a "help screen" listing common Git commands.](media/github_help.png)
